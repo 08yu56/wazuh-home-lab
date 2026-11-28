@@ -27,5 +27,5 @@ scripts/lab.sh generates:
 
 ## Screenshots
 (always updating)
-
+![Agent overview](agent-overview.png)
 
