@@ -27,5 +27,10 @@ scripts/lab.sh generates:
 
 ## Screenshots
 (always updating)
+## Agent Overview
 ![Agent overview](agent-overview.png)
+
+## Security events after running the script 
+![Agent overview](agent-overview.png)
+
 
