@@ -33,4 +33,14 @@ scripts/lab.sh generates:
 ## Security events after running the script 
 ![Security events](security-events.png)
 
+## What the script does (this is simplified because i did not write the script)
+Setup: tells Wazuh to watch one test folder.
+Fake attacks, 3 times:
+- tries to log in with fake usernames (guessing accounts)
+- tries to use admin powers when it shouldn't (sudo)
+- adds and removes a user and group
+- creates, edits, and deletes a file in the watched folder
+Cleanup: deletes everything it made.
+
+
 
