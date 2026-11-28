@@ -31,6 +31,6 @@ scripts/lab.sh generates:
 ![Agent overview](agent-overview.png)
 
 ## Security events after running the script 
-![Agent overview](agent-overview.png)
+![Security events](security-events.png)
 
 
