@@ -40,6 +40,7 @@ Fake attacks, 3 times:
 - tries to use admin powers when it shouldn't (sudo)
 - adds and removes a user and group
 - creates, edits, and deletes a file in the watched folder
+
 Cleanup: deletes everything it made.
 
 
