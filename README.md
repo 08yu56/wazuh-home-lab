@@ -7,13 +7,15 @@ setting one up myself.
 
 !! also i will be adding more agents, as of 28/11/26 i have 1 ubuntu user, will be adding a windows user agent soon
 
+Update 1.0 29/11/26: Added a Windows Machine, 2 agents as of now including Ubuntu
+
 
 ## Goal
 Set up a Wazuh SIEM, simulate suspicious activity on an endpoint, and see how alerts show up in the dashboard 
 
 ## Lab Setup
 Lenovo T480: Wazuh server, Ubuntu 16GB Ram, all in one installer (manager, indexer, dashboard)
-HP Laptop: Ubuntu User Agent Host, Ubuntu VM in Virtual Box, stored on an external 1 TB SSD
+HP Laptop: Ubuntu User Agent Host and Windows Host, Ubuntu VM in Virtual Box, stored on an external 1 TB SSD
 
 VM runs the Wazuh agent and reports to the T480 over my home network
 
@@ -42,6 +44,10 @@ Fake attacks, 3 times:
 - creates, edits, and deletes a file in the watched folder
 
 Cleanup: deletes everything it made.
+
+### Windows Agent
+![Windows agent](windows-agent.png)
+As of now, I haven't ran anything
 
 
 
