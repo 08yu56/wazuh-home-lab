@@ -29,7 +29,7 @@ scripts/lab.sh generates:
 
 ## Screenshots
 (always updating)
-## Agent Overview
+## Ubuntu Agent 
 ![Agent overview](agent-overview.png)
 
 ## Security events after running the script 
@@ -45,7 +45,7 @@ Fake attacks, 3 times:
 
 Cleanup: deletes everything it made.
 
-### Windows Agent
+## Windows Agent
 ![Windows agent](windows-agent.png)
 As of now, I haven't ran anything
 
