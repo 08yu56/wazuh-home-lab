@@ -5,9 +5,15 @@ My first cybersecurity project! I was inspired to build this after doing
 the Kibana challenge at DIV0, and wanted to learn how a SIEM works by
 setting one up myself.
 
+## Inspiration
+This project was inspired by the DIV0 Kibana challenge. I also did the
+leaked .env challenge, and wrote up what I learned here:
+[Leaked .env challenge writeup](https://docs.google.com/document/d/1GzsTryX37l-Hv3APcd_ovjizWy9xlORudgBCVBCcZKc/edit?usp=sharing)
+
 !! also i will be adding more agents, as of 28/11/26 i have 1 ubuntu user, will be adding a windows user agent soon
 
-Update 1.0 29/11/26: Added a Windows Machine, 2 agents as of now including Ubuntu
+## Updates
+1.0 29/11/26: Added a Windows Machine, 2 agents as of now including Ubuntu
 
 
 ## Goal
